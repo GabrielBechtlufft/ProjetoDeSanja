@@ -345,7 +345,7 @@ section.contato > .botao > a {
     flex-wrap: wrap; /* Permite que os itens quebrem a linha quando necessário */
     gap: 50px; /* Adiciona espaço entre os itens das redes sociais */
     margin: 40px 0; /* Adiciona uma margem vertical em torno das redes sociais */
-    margin-top: 80px;
+    margin-top: 80px; /*Alterar a margem superior*/
 }
 
 .rede {
@@ -368,10 +368,10 @@ section.contato > .botao > a {
 .rede i {
   font-size: 30px; /* Define o tamanho do ícone dentro do item de rede social */
   margin-bottom: 10px; /* Adiciona uma margem inferior para espaçar o ícone do texto */
-  position: relative;
-  top: -25px;
-  right: 35px;
-  height: 30px;
+  position: relative; /*Deixar os itens serem movidos livremente*/
+  top: -25px; /*Mover para cima*/
+  right: 35px; /*Mover para a esquerda*/
+  height: 30px; /*Alterar a altura*/
 }
 
 .rede:hover {
